@@ -1,0 +1,81 @@
+/* waveAnimation.css */
+.box-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 54px;
+  --boxSize: 10px; /* Box size for better visibility */
+  --gutter: 8px;
+  width: calc((var(--boxSize) + var(--gutter)) * 13);
+}
+
+.box {
+  width: var(--boxSize);
+  height: 100%;
+  background: linear-gradient(40deg, #364562 20%, #C96850 100%) no-repeat;  /* Base color for the boxes 
+  border-radius: 12px;*/
+  transform: scaleY(0.1); /* Initial state with small height */
+  transition: transform 0.3s ease-in-out;
+}
+
+.box-active {
+  animation-duration: 1.2s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.box1.box-active {
+  animation-name: quiet;
+}
+.box2.box-active {
+  animation-name: normal;
+}
+.box3.box-active {
+  animation-name: quiet;
+}
+.box4.box-active {
+  animation-name: loud;
+}
+.box5.box-active {
+  animation-name: quiet;
+}
+.box6.box-active {
+  animation-name: normal;
+}
+.box7.box-active {
+  animation-name: quiet;
+}
+
+@keyframes quiet {
+  25% {
+    transform: scaleY(0.6);
+  }
+  50% {
+    transform: scaleY(0.4);
+  }
+  75% {
+    transform: scaleY(0.8);
+  }
+}
+@keyframes normal {
+  25% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(0.4);
+  }
+  75% {
+    transform: scaleY(0.6);
+  }
+}
+@keyframes loud {
+  25% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(0.4);
+  }
+  75% {
+    transform: scaleY(1.2);
+  }
+}

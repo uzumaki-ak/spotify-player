@@ -1,0 +1,14 @@
+.screen-container{
+  width: calc(100% - 100px);
+  height: 100%;
+  background-color: #1E2A3E;
+  border-radius: 30px;
+  background-color: #1e2a3e;
+opacity: 1;
+background-image: radial-gradient(circle at center center, #b9c2d1, #adb7ca), repeating-radial-gradient(circle at center center, #9fa4ad, #9096a0, 30px, transparent 70px, transparent 40px);
+background-blend-mode: multiply;
+}
+
+.flex{
+  display: flex;
+}
